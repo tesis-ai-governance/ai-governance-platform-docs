@@ -10,12 +10,12 @@ Para evitar duplicaciones, la documentación y el código se reparten en reposit
 |---|---|---|
 | [`agentic-ai-governance-foundations`](https://github.com/enzo-loren/agentic-ai-governance-foundations) *(repositorio privado)* | **Fuente única de conocimiento y guía consultiva** | Fundamentos, aplicabilidad (`S1–S4`), assessment, guía de decisión, ficha de servicios AWS, matriz de integración (`GOV-021`) y catálogo de 72 controles (`CHK-*`). |
 | [`agentic-ai-governance-platform`](https://github.com/enzo-loren/agentic-ai-governance-platform) *(repositorio privado)* | **Producto ejecutable e ingeniería** | Código real del Módulo A (`servicios`, `infra` CDK, `consola`), especificaciones en `insumo/` y pruebas. |
-| [`agent-ai-governance-ui`](https://github.com/tesis-ai-governance/agent-ai-governance-ui) | **Referencia UX y vocabulario de consola** | Consola navegable con las secciones operativas (*Catalog, Connections, Rules, Activity, Approvals, Spending, Audit*). |
+| [`agent-ai-governance-ui`](https://github.com/tesis-ai-governance/agent-ai-governance-ui) | **Referencia UX y vocabulario de consola** | Consola navegable con las secciones operativas (*Overview, Catalog, Connections, Rules, Activity, Approvals, Spending, Audit*). |
 | **Este repositorio (`ai-governance-platform-docs`)** | **Portal visual y escaparate interactivo** | Vistas HTML/Cloudscape para reuniones, arquitectura explorable, estimador de costos y guías interactivas de integración. |
 
 ## Equivalencia de vocabulario
 
-Las vistas históricas de este portal usan códigos técnicos (`Conexión A / B / C`) que en la consola operativa corresponden a:
+Las vistas interactivas y guías técnicas de este portal usan los códigos internos (`Conexión A / B / C`) que en la consola operativa corresponden a:
 
 - **Integración de Model (`Model requests`)** = Conexión A (inferencia)
 - **Integración de Tools (`Tool execution`)** = Conexión B (herramientas MCP / targets)
